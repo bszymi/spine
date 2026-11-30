@@ -5,7 +5,7 @@ title: Security Review Remediation (2026-10)
 status: In Progress
 owner: bszymi
 created: 2026-10-23
-last_updated: 2026-11-05
+last_updated: 2026-11-30
 links:
   - type: related_to
     target: /initiatives/INIT-023-security-audit-remediation/initiative.md
@@ -221,6 +221,7 @@ Task IDs are unique across the initiative, as in INIT-023.
 | EPIC-004 | TASK-009 | Toolchain and dependency bumps, Dockerfile and CI pinning, govulncheck, Dependabot | SC-01 (Spine), SC-06, SC-08, SC-09 | S | yes (MVS) |
 | EPIC-004 | TASK-013 | Dependency refresh: postgres digest, the gomod group (pgx v5.11.0), LocalStack 4.14.0 (replaces Dependabot #602 and #604) | — | S | yes (MVS; `TypeMap` on SMP's fakes) |
 | EPIC-004 | TASK-014 | Go 1.27 toolchain: pins, golangci-lint, and JSON that does not depend on the encoding/json engine (replaces Dependabot #598) | — | S | yes (SMP Go 1.27 re-pin) |
+| EPIC-004 | TASK-015 | Go 1.27.4: toolchain and builder-image pins (GO-2026-6859, net/http) | — | S | yes (SMP Go 1.27.4 re-pin) |
 | EPIC-005 | TASK-010 | Initiative close: integration, gates, documentation and the SMP hand-off | — | S | yes (closing pin) |
 
 **Grouping notes.**
