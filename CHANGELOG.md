@@ -6,6 +6,20 @@ release is cut — this file is a staging area.
 
 ---
 
+## INIT-024 — Security Review Remediation (EPIC-004 TASK-015: Go 1.27.4)
+
+Fixes GO-2026-6859, a vulnerability in the standard library's `net/http` that `govulncheck`
+reports as reachable under go1.27.3. No source change and no runtime schema change.
+
+### Security
+
+- **Go toolchain go1.27.4.** go.mod's `toolchain` line, the Dockerfile builder, the CI git-floor
+  container and the Makefile's `DOCKER_GO` move to `golang:1.27.4-bookworm@sha256:ce59b414…`
+  (the index of 2026-11-30; `GOLANG_VERSION=1.27.4` on every platform), and every setup-go step
+  installs 1.27.4. The `go` line stays `go 1.26.0`.
+
+---
+
 ## INIT-025 — Assumption Artifacts (EPIC-001: the Assumption type, three link types, links found by target)
 
 ADR-017. No migration and no change to stored rows.
